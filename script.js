@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
     // 0. Optionnel : injecter ta clé Web3Forms ici si tu ne veux pas la laisser en clair dans index.html
     const web3FormsKeyInput = document.getElementById("web3forms-access-key");
-    const WEB3FORMS_ACCESS_KEY = ""; // Colle ta clé ici si tu veux l'injecter via JS
+    const WEB3FORMS_ACCESS_KEY = "";
     if (web3FormsKeyInput && WEB3FORMS_ACCESS_KEY) {
         web3FormsKeyInput.value = WEB3FORMS_ACCESS_KEY;
     }
@@ -187,7 +187,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 step4Title: "Structure, design & équilibre",
                 step4Text: "J'apprécie le code soigné et les interfaces claires — au quotidien, je trouve mon équilibre dans la lecture, le sport, les voyages ou la cuisine (comme avec le <em>Tortellini Timer</em>).",
                 storyQuote: "« Une architecture logicielle propre et une pensée analytique créent des systèmes fiables — et avec l'IA et un bon design naissent des idées à forte valeur ajoutée. »",
-                storyAuthor: "— Ma philosophie",
+                storyAuthor: "— Ma Philosophie",
                 focusTitle: "Axes clés & domaines",
                 focus1Title: "💻 Développement logiciel & architectures",
                 focus1Desc: "Développement concret d'applications backend et web avec <strong>Java, Spring Boot, APIs REST et React</strong> — incluant POO, structures de données, concurrence, tests unitaires/d'intégration et débogage.",
@@ -399,7 +399,6 @@ document.addEventListener("DOMContentLoaded", () => {
         if (!translations[lang]) return;
         currentLang = lang;
         localStorage.setItem("lang", lang);
-        htmlElement.setAttribute("lang", lang);
 
         document.querySelectorAll("[data-lang]").forEach(btn => {
             btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
