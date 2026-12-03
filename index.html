@@ -195,14 +195,21 @@
         <div class="container nav-content">
             <a href="#" class="logo">Laurita<span>.dev</span></a>
             <ul class="nav-links">
-                <li><a href="#about">Über mich</a></li>
-                <li><a href="#story">Meine Story</a></li>
-                <li><a href="#focus">Fokus</a></li>
-                <li><a href="#skills">Kompetenzen</a></li>
-                <li><a href="#projects">Projekte</a></li>
-                <li><a href="#contact">Kontakt</a></li>
-                <!-- Dark/Light Mode Umschalter -->
-                <li><button id="theme-toggle" class="theme-toggle-btn" title="Theme wechseln" aria-label="Theme wechseln">🌙</button></li>
+                <li><a href="#about" data-i18n="navAbout">Über mich</a></li>
+                <li><a href="#story" data-i18n="navStory">Meine Story</a></li>
+                <li><a href="#focus" data-i18n="navFocus">Fokus</a></li>
+                <li><a href="#skills" data-i18n="navSkills">Kompetenzen</a></li>
+                <li><a href="#projects" data-i18n="navProjects">Projekte</a></li>
+                <li><a href="#contact" data-i18n="navContact">Kontakt</a></li>
+                <li class="nav-controls">
+                    <div class="lang-switcher" role="group" aria-label="Language switcher">
+                        <button type="button" class="lang-btn active" data-lang="de">DE</button>
+                        <button type="button" class="lang-btn" data-lang="fr">FR</button>
+                        <button type="button" class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                    <!-- Dark/Light Mode Umschalter -->
+                    <button id="theme-toggle" class="theme-toggle-btn" title="Theme wechseln" aria-label="Theme wechseln">🌙</button>
+                </li>
             </ul>
         </div>
     </nav>
@@ -210,13 +217,13 @@
     <!-- Hero-Bereich -->
     <header class="hero">
         <div class="container">
-            <span class="badge">RPTU Kaiserslautern-Landau · B.Sc. Informatik</span>
+            <span class="badge" data-i18n="heroBadge">RPTU Kaiserslautern-Landau · B.Sc. Informatik</span>
             <h1>Laurita Elsa Kenfack</h1>
-            <p class="subtitle"><strong>Softwareentwicklung</strong>, <strong>KI &amp; Machine Learning</strong> — mit analytischem Blick und Freude an sauberem Code</p>
+            <p class="subtitle" data-i18n-html="heroSubtitle"><strong>Softwareentwicklung</strong>, <strong>KI &amp; Machine Learning</strong> — mit analytischem Blick und Freude an sauberem Code</p>
             <div class="hero-actions">
-                <a href="#projects" class="btn btn-primary">Projekte ansehen</a>
-                <a href="CV_Laurita%20Elsa_Kenfack.pdf" download="CV_Laurita_Elsa_Kenfack.pdf" class="btn btn-outline">📄 Lebenslauf herunterladen</a>
-                <a href="#contact" class="btn btn-outline">Kontakt</a>
+                <a href="#projects" class="btn btn-primary" data-i18n="btnProjects">Projekte ansehen</a>
+                <a href="CV_Laurita%20Elsa_Kenfack.pdf" download="CV_Laurita_Elsa_Kenfack.pdf" class="btn btn-outline" data-i18n="btnCv">📄 Lebenslauf herunterladen</a>
+                <a href="#contact" class="btn btn-outline" data-i18n="btnContact">Kontakt</a>
             </div>
         </div>
     </header>
@@ -224,16 +231,16 @@
     <main class="container">
         <!-- Über mich -->
         <section id="about" class="section">
-            <h2 class="section-title">Über mich</h2>
+            <h2 class="section-title" data-i18n="aboutTitle">Über mich</h2>
             <div class="about-grid">
                 <div class="profile-container">
                     <img src="images/profile.jpg" alt="Laurita Elsa Kenfack Profilbild" class="profile-img">
                 </div>
                 <div class="about-text">
-                    <p>
+                    <p data-i18n-html="aboutP1">
                         <strong>Softwareentwicklung</strong> und <strong>Künstliche Intelligenz</strong> sind meine Leidenschaft! Als Informatikstudentin im 5. Semester an der RPTU Kaiserslautern-Landau (Schwerpunkt <em>Intelligent Systems</em>) verbinde ich fundierte Konzepte aus OOP, Algorithmen, Datenstrukturen und Mathematik direkt mit der praktischen Umsetzung.
                     </p>
-                    <p>
+                    <p data-i18n-html="aboutP2">
                         Ob REST-APIs mit Java und Spring Boot, Web-Anwendungen mit React oder KI-gestützte Tools in Python: Mir ist wichtig, wartbaren, getesteten und nutzerfreundlichen Code zu schreiben. Durch mein Engagement bei <strong>JustCode KL</strong>, das <em>Programmierpraktikum</em> und Teamprojekte bringe ich Struktur, Teamgeist und schnelle Auffassungsgabe in jedes Projekt ein.
                     </p>
                 </div>
@@ -242,12 +249,12 @@
 
         <!-- Meine Story & Motivation -->
         <section id="story" class="section">
-            <h2 class="section-title">Hinter den Kulissen: Meine Story</h2>
+            <h2 class="section-title" data-i18n="storyTitle">Hinter den Kulissen: Meine Story</h2>
             
             <div class="story-wrapper">
                 <!-- Header / Intro -->
                 <div class="story-header-card">
-                    <div class="story-lead">
+                    <div class="story-lead" data-i18n="storyLead">
                         ✨ Von Jaunde nach Kaiserslautern: Eine Reise aus Ausdauer, Neugier und Begeisterung für Softwareentwicklung &amp; KI.
                     </div>
                 </div>
@@ -257,8 +264,8 @@
                     <!-- Schritt 1: Wurzeln -->
                     <div class="story-step-card">
                         <div class="story-step-icon">🌍</div>
-                        <div class="story-step-title">Die Wurzeln</div>
-                        <p>
+                        <div class="story-step-title" data-i18n="step1Title">Die Wurzeln</div>
+                        <p data-i18n="step1Text">
                             Meine Geschichte beginnt in Jaunde (Kamerun), wo ich gelernt habe, dass man mit Entschlossenheit, Neugier und Offenheit jede Grenze überwinden kann.
                         </p>
                     </div>
@@ -266,8 +273,8 @@
                     <!-- Schritt 2: Der Weg nach Deutschland -->
                     <div class="story-step-card">
                         <div class="story-step-icon">🚀</div>
-                        <div class="story-step-title">Der Sprung</div>
-                        <p>
+                        <div class="story-step-title" data-i18n="step2Title">Der Sprung</div>
+                        <p data-i18n-html="step2Text">
                             Der Schritt nach Deutschland und der erfolgreiche Erwerb des <strong>DSH-3-Zertifikats</strong> (C1-Niveau) zeigten mir, dass Sprache und Kultur keine Barrieren, sondern Brücken sind.
                         </p>
                     </div>
@@ -275,8 +282,8 @@
                     <!-- Schritt 3: Softwareentwicklung, KI & Analytik -->
                     <div class="story-step-card">
                         <div class="story-step-icon">💻</div>
-                        <div class="story-step-title">Software, KI &amp; Analytik</div>
-                        <p>
+                        <div class="story-step-title" data-i18n="step3Title">Software, KI &amp; Analytik</div>
+                        <p data-i18n-html="step3Text">
                             In der Informatik reizt mich das Zusammenspiel aus <strong>Softwareentwicklung</strong> (Architektur, APIs, Tests, Teamarbeit) sowie <strong>KI, Machine Learning</strong> und mathematischer Klarheit.
                         </p>
                     </div>
@@ -284,8 +291,8 @@
                     <!-- Schritt 4: Logik, Ästhetik & Balance -->
                     <div class="story-step-card">
                         <div class="story-step-icon">✨</div>
-                        <div class="story-step-title">Struktur, Design &amp; Ausgleich</div>
-                        <p>
+                        <div class="story-step-title" data-i18n="step4Title">Struktur, Design &amp; Ausgleich</div>
+                        <p data-i18n-html="step4Text">
                             Ich schätze sauberen Code und klare Oberflächen — im Alltag finde ich meinen Ausgleich beim Lesen, Sport, Reisen oder beim Kochen (wie beim <em>Tortellini Timer</em>).
                         </p>
                     </div>
@@ -293,31 +300,31 @@
 
                 <!-- Signatur-Zitat -->
                 <div class="story-quote">
-                    « Saubere Softwarearchitektur und analytisches Denken schaffen stabile Systeme — und mit KI und gutem Design entstehen Ideen mit echtem Mehrwert. »
-                    <span>— Meine Philosophie</span>
+                    <span class="story-quote-text" data-i18n="storyQuote">« Saubere Softwarearchitektur und analytisches Denken schaffen stabile Systeme — und mit KI und gutem Design entstehen Ideen mit echtem Mehrwert. »</span>
+                    <span data-i18n="storyAuthor">— Meine Philosophie</span>
                 </div>
             </div>
         </section>
 
         <!-- Fokus & Fachbereiche -->
         <section id="focus" class="section">
-            <h2 class="section-title">Fokus &amp; Fachbereiche</h2>
+            <h2 class="section-title" data-i18n="focusTitle">Fokus &amp; Fachbereiche</h2>
             <div class="skills-grid">
                 <div class="skill-card">
-                    <h3>💻 Softwareentwicklung &amp; Architekturen</h3>
-                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.5rem;">
+                    <h3 data-i18n="focus1Title">💻 Softwareentwicklung &amp; Architekturen</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.5rem;" data-i18n-html="focus1Desc">
                         Praxisnahe Entwicklung von Backend- und Web-Anwendungen mit <strong>Java, Spring Boot, REST-APIs und React</strong> — inklusive OOP, Datenstrukturen, Nebenläufigkeit, Unit-/Integrationstests und Debugging.
                     </p>
                 </div>
                 <div class="skill-card">
-                    <h3>🤖 KI, Machine Learning &amp; Mathematik</h3>
-                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.5rem;">
+                    <h3 data-i18n="focus2Title">🤖 KI, Machine Learning &amp; Mathematik</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.5rem;" data-i18n-html="focus2Desc">
                         Entwicklung intelligenter Anwendungen (z. B. LLM-gestützte Werkzeuge wie <em>Lumina Code KI</em>) auf Basis solider mathematischer Grundlagen und numerischer Modelle in Python (NumPy, Pandas, Matplotlib).
                     </p>
                 </div>
                 <div class="skill-card">
-                    <h3>🤝 Agile Teams &amp; Community</h3>
-                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.5rem;">
+                    <h3 data-i18n="focus3Title">🤝 Agile Teams &amp; Community</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.5rem;" data-i18n-html="focus3Desc">
                         Erfahrung in agilen Teamprojekten, Versionskontrolle (Git, GitLab, GitHub) und aktivem Austausch bei <strong>JustCode KL</strong> — beim gemeinsamen Programmieren, Klären von Schnittstellen und Unterstützen anderer.
                     </p>
                 </div>
@@ -326,28 +333,28 @@
 
         <!-- Kompetenzen -->
         <section id="skills" class="section">
-            <h2 class="section-title">Kompetenzen &amp; Technologien</h2>
+            <h2 class="section-title" data-i18n="skillsTitle">Kompetenzen &amp; Technologien</h2>
             <div class="skills-grid">
                 <div class="skill-card">
-                    <h3>Softwareentwicklung &amp; Backend</h3>
+                    <h3 data-i18n="skill1Title">Softwareentwicklung &amp; Backend</h3>
                     <div class="tags">
                         <span>Java</span><span>Spring Boot</span><span>REST-APIs</span><span>OOP &amp; Algorithmen</span><span>Nebenläufigkeit</span><span>Unit- &amp; Integrationstests</span><span>C / C++</span><span>F#</span>
                     </div>
                 </div>
                 <div class="skill-card">
-                    <h3>Web &amp; Frontend</h3>
+                    <h3 data-i18n="skill2Title">Web &amp; Frontend</h3>
                     <div class="tags">
                         <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>DOM &amp; LocalStorage</span><span>Responsive Web Design</span>
                     </div>
                 </div>
                 <div class="skill-card">
-                    <h3>KI, ML &amp; Daten</h3>
+                    <h3 data-i18n="skill3Title">KI, ML &amp; Daten</h3>
                     <div class="tags">
                         <span>Python</span><span>KI / LLMs</span><span>Machine Learning</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Lineare Algebra &amp; Analysis</span>
                     </div>
                 </div>
                 <div class="skill-card">
-                    <h3>Datenbanken &amp; Tools</h3>
+                    <h3 data-i18n="skill4Title">Datenbanken &amp; Tools</h3>
                     <div class="tags">
                         <span>MySQL</span><span>PostgreSQL</span><span>Git</span><span>GitLab / GitHub</span><span>IntelliJ</span><span>VS Code / Eclipse</span><span>Maven / Tomcat</span>
                     </div>
@@ -357,14 +364,14 @@
 
         <!-- Projekte -->
         <section id="projects" class="section">
-            <h2 class="section-title">Projekte</h2>
+            <h2 class="section-title" data-i18n="projectsTitle">Projekte</h2>
             
             <!-- Interaktive Filtertasten -->
             <div class="project-filters">
-                <button class="filter-btn active" data-filter="all">Alle</button>
-                <button class="filter-btn" data-filter="java">Software &amp; Backend</button>
-                <button class="filter-btn" data-filter="web">Web</button>
-                <button class="filter-btn" data-filter="ai-math">KI &amp; Python</button>
+                <button class="filter-btn active" data-filter="all" data-i18n="filterAll">Alle</button>
+                <button class="filter-btn" data-filter="java" data-i18n="filterJava">Software &amp; Backend</button>
+                <button class="filter-btn" data-filter="web" data-i18n="filterWeb">Web</button>
+                <button class="filter-btn" data-filter="ai-math" data-i18n="filterAiMath">KI &amp; Python</button>
             </div>
 
             <div class="projects-grid">
@@ -377,10 +384,10 @@
                             <span>KI / LLM</span><span>Python</span><span>Streamlit</span><span>Groq API</span>
                         </div>
                         <h3>Lumina Code KI</h3>
-                        <p>Ein intelligenter, KI-gestützter Code-Mentor für interaktive Code-Analyse, Fehlererklärung und Lernreflexion mit Mehrsprachigkeit und Chat-Historie.</p>
+                        <p data-i18n="proj1Desc">Ein intelligenter, KI-gestützter Code-Mentor für interaktive Code-Analyse, Fehlererklärung und Lernreflexion mit Mehrsprachigkeit und Chat-Historie.</p>
                         <div class="project-links">
-                            <a href="https://lumina-code-ki-blzuvybngvappdnuwgyypna.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live-Demo</a>
-                            <a href="https://github.com/Laurita003/lumina-code-ki" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+                            <a href="https://lumina-code-ki-blzuvybngvappdnuwgyypna.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="liveDemo">Live-Demo</a>
+                            <a href="https://github.com/Laurita003/lumina-code-ki" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="github">GitHub</a>
                         </div>
                     </div>
                 </article>
@@ -393,9 +400,9 @@
                             <span>Java</span><span>Spring Boot</span><span>React</span><span>MySQL</span>
                         </div>
                         <h3>Smart Mensa</h3>
-                        <p>Full-Stack-Anwendung (Web &amp; Mobile) zur Essensplanung mit REST-API, Datenbankanbindung, Dokumentation und Koordination im agilen Team.</p>
+                        <p data-i18n="proj2Desc">Full-Stack-Anwendung (Web &amp; Mobile) zur Essensplanung mit REST-API, Datenbankanbindung, Dokumentation und Koordination im agilen Team.</p>
                         <div class="project-links">
-                            <a href="https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitLab</a>
+                            <a href="https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="gitlab">GitLab</a>
                         </div>
                     </div>
                 </article>
@@ -408,10 +415,10 @@
                             <span>HTML</span><span>CSS</span><span>JavaScript</span>
                         </div>
                         <h3>Memory Matrix</h3>
-                        <p>Ein interaktives visuelles Gedächtnisspiel zur Förderung der räumlichen Merkfähigkeit mit steigenden Schwierigkeitsstufen und dynamischer Raster-Generierung.</p>
+                        <p data-i18n="proj3Desc">Ein interaktives visuelles Gedächtnisspiel zur Förderung der räumlichen Merkfähigkeit mit steigenden Schwierigkeitsstufen und dynamischer Raster-Generierung.</p>
                         <div class="project-links">
-                            <a href="https://laurita003.github.io/Memory-Matrix/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live-Demo</a>
-                            <a href="https://github.com/Laurita003/Memory-Matrix" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+                            <a href="https://laurita003.github.io/Memory-Matrix/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="liveDemo">Live-Demo</a>
+                            <a href="https://github.com/Laurita003/Memory-Matrix" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="github">GitHub</a>
                         </div>
                     </div>
                 </article>
@@ -424,10 +431,10 @@
                             <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
                         </div>
                         <h3>Tortellini Timer</h3>
-                        <p>Interaktive Pomodoro- und Küchen-Timer-Webanwendung mit Aufgabenverwaltung, Musikplayer, Statistiken und LocalStorage-Datenhaltung.</p>
+                        <p data-i18n="proj4Desc">Interaktive Pomodoro- und Küchen-Timer-Webanwendung mit Aufgabenverwaltung, Musikplayer, Statistiken und LocalStorage-Datenhaltung.</p>
                         <div class="project-links">
-                            <a href="https://laurita003.github.io/Tortellini-Timer/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live-Demo</a>
-                            <a href="https://github.com/Laurita003/Tortellini-Timer" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+                            <a href="https://laurita003.github.io/Tortellini-Timer/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="liveDemo">Live-Demo</a>
+                            <a href="https://github.com/Laurita003/Tortellini-Timer" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="github">GitHub</a>
                         </div>
                     </div>
                 </article>
@@ -440,9 +447,9 @@
                             <span>Java</span><span>Concurrency</span><span>Multithreading</span>
                         </div>
                         <h3>Ticketverkauf (Java)</h3>
-                        <p>Automatisiertes Ticketverwaltungssystem mit thread-sicherer Verarbeitung paralleler Käufe, Warteschlange und dynamischer Ticketfreigabe.</p>
+                        <p data-i18n="proj5Desc">Automatisiertes Ticketverwaltungssystem mit thread-sicherer Verarbeitung paralleler Käufe, Warteschlange und dynamischer Ticketfreigabe.</p>
                         <div class="project-links">
-                            <a href="https://github.com/Laurita003/Ticketverkauf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+                            <a href="https://github.com/Laurita003/Ticketverkauf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="github">GitHub</a>
                         </div>
                     </div>
                 </article>
@@ -455,10 +462,10 @@
                             <span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
                         </div>
                         <h3>Number Guessing Game</h3>
-                        <p>Ein interaktives Zahlenratespiel mit verschiedenen Schwierigkeitsgraden, intelligenter Eingabevalidierung, Versuchshistorie und direktem Replay-Modus.</p>
+                        <p data-i18n="proj6Desc">Ein interaktives Zahlenratespiel mit verschiedenen Schwierigkeitsgraden, intelligenter Eingabevalidierung, Versuchshistorie und direktem Replay-Modus.</p>
                         <div class="project-links">
-                            <a href="https://laurita003.github.io/Number-Guessing-Game-App/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live-Demo</a>
-                            <a href="https://github.com/Laurita003/Number-Guessing-Game" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+                            <a href="https://laurita003.github.io/Number-Guessing-Game-App/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="liveDemo">Live-Demo</a>
+                            <a href="https://github.com/Laurita003/Number-Guessing-Game" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="github">GitHub</a>
                         </div>
                     </div>
                 </article>
@@ -468,30 +475,30 @@
 
         <!-- Kontakt -->
         <section id="contact" class="section">
-            <h2 class="section-title">Kontakt</h2>
+            <h2 class="section-title" data-i18n="contactTitle">Kontakt</h2>
             <div class="contact-card">
-                <p>Sie suchen Unterstützung in der Softwareentwicklung, im Web-/Backend-Bereich oder im Umfeld von KI und Daten? Schreiben Sie mir gerne eine Nachricht:</p>
+                <p data-i18n="contactText">Sie suchen Unterstützung in der Softwareentwicklung, im Web-/Backend-Bereich oder im Umfeld von KI und Daten? Schreiben Sie mir gerne eine Nachricht:</p>
                 <form action="https://api.web3forms.com/submit" method="POST" class="contact-form" id="contact-form">
                     <input type="hidden" name="access_key" id="web3forms-access-key" value="7bb0add9-6ae4-42ee-bfb0-9272dfc7e8cb">
                     
                     <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" placeholder="Ihr Name" required>
+                        <label for="name" data-i18n="formName">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Ihr Name" data-i18n-placeholder="formNamePh" required>
                     </div>
                     <div class="form-group">
-                        <label for="email">E-Mail</label>
-                        <input type="email" id="email" name="email" placeholder="ihre.email@example.com" required>
+                        <label for="email" data-i18n="formEmail">E-Mail</label>
+                        <input type="email" id="email" name="email" placeholder="ihre.email@example.com" data-i18n-placeholder="formEmailPh" required>
                     </div>
                     <div class="form-group">
-                        <label for="subject">Betreff</label>
-                        <input type="text" id="subject" name="subject" placeholder="Worum geht es?" required>
+                        <label for="subject" data-i18n="formSubject">Betreff</label>
+                        <input type="text" id="subject" name="subject" placeholder="Worum geht es?" data-i18n-placeholder="formSubjectPh" required>
                     </div>
                     <div class="form-group">
-                        <label for="message">Nachricht</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Ihre Nachricht..." required></textarea>
+                        <label for="message" data-i18n="formMessage">Nachricht</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Ihre Nachricht..." data-i18n-placeholder="formMessagePh" required></textarea>
                     </div>
                     <input type="checkbox" name="botcheck" style="display: none;">
-                    <button type="submit" class="btn btn-primary">Nachricht senden</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="formSubmit">Nachricht senden</button>
                 </form>
             </div>
         </section>
@@ -500,7 +507,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container footer-content">
-            <p>&copy; 2026 Laurita Elsa Kenfack. Alle Rechte vorbehalten.</p>
+            <p data-i18n="footerRights">&copy; 2026 Laurita Elsa Kenfack. Alle Rechte vorbehalten.</p>
             <div class="social-links">
                 <a href="https://github.com/Laurita003" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/laurita-kenfack-b97b0a3aa" target="_blank" rel="noopener noreferrer">LinkedIn</a>
